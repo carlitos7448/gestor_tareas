@@ -1,0 +1,5 @@
+- [ ] Verificar que App.js compile con los nuevos imports (Encabezado/FormularioActividad/Actividad)
+- [ ] Verificar que se creen correctamente: src/styles/colores.js, src/components/Encabezado.js, src/components/FormularioActividad.js, src/components/Actividad.js
+- [x] Probar funcionalidad: agregar actividad (con fecha), marcar completada, eliminar
+- [x] Verificar que el diseño usa verdes/blancos y tarjetas con bordes redondeados + sombras suaves
+- [ ] (Opcional) Limpiar/renombrar archivos viejos en src/components (Header/TaskInput/TaskItem) si se requiere 100% coherencia
